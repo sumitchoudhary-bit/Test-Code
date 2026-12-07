@@ -8,9 +8,9 @@ echo "Sum of the two number : $first+$second";
 
 
 
-function (a+b){
+function ($a, $b) {
 
-  return a+b;
+  return $a + $b;
 }
 
 ?>
